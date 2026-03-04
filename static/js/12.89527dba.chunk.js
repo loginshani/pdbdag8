@@ -1,0 +1,2 @@
+(this["webpackJsonppancake-frontend"]=this["webpackJsonppancake-frontend"]||[]).push([[12],{1339:function(n,c){},1389:function(n,c){},1391:function(n,c){},1424:function(n,c){},1442:function(n,c){},1444:function(n,c){}}]);
+//# sourceMappingURL=12.89527dba.chunk.js.map
